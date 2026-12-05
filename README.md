@@ -66,6 +66,14 @@ The community built the bash compressor 85k developers starred. Now it is buildi
 
 <br>
 
+## Security Audit
+| | |
+|-|-|
+| Last audit | 2026-12-05 |
+| Status | ISSUES FIXED |
+| Summary | 21 dependency advisories fixed via lockfile bumps; 3 non-blocking items unresolved (libsqlite3-sys major bump, chrono unmaintained, gitleaks fixture hits) |
+| Report | [Security reports/security-audit-2026-12-05.md](Security%20reports/security-audit-2026-12-05.md) |
+
 ## Install & forget
 
 **macOS, and Linux with Homebrew**
