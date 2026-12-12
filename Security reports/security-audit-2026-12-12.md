@@ -4,6 +4,7 @@
 - Issues found: 18 | Auto-fixed: 15 | Unresolved: 3
 - Status: ISSUES REMAINING (3 non-blocking MEDIUM/informational items; no HIGH/CRITICAL unresolved; no live-verified secrets)
 - Gate: scheduled run stopped before STEP 6 because the STEP 2 merge had conflicts (5 files). The merge was later redone on user request: conflict hunks resolved to upstream (fork's quick-xml 0.41 adaptation is superseded by upstream's 0.42 support); fork-only changes elsewhere (ci.yml, cd.yml, version 0.50.0) preserved.
+- Final merge: `fork/develop` merged before push. Lockfile conflicts took the higher version per entry, so some crates are newer than the Fixed Issues table (e.g. proxy rustls 0.23.48, tokio 1.54.1). `rtk` version on `develop` is 0.49.0, matching upstream `develop`. Gate re-run: fmt/clippy clean, root 6119 and proxy 302 tests passed; OSV leaves only chrono and libsqlite3-sys.
 
 ## Fixed Issues
 | # | Component | Advisory | Change |
