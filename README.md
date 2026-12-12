@@ -100,6 +100,14 @@ Restart your agent. That's it: when it runs `git status`, RTK runs `rtk git stat
 
 <br>
 
+## Security Audit
+| | |
+|-|-|
+| Last audit | 2026-12-12 |
+| Status | ISSUES REMAINING |
+| Summary | 15 advisories fixed (root + proxy lockfiles); 3 non-blocking items open (chrono unmaintained, libsqlite3-sys pinned, GitHub Actions tags unpinned) |
+| Report | [Security reports/security-audit-2026-12-12.md](Security%20reports/security-audit-2026-12-12.md) |
+
 ## Measure it: `rtk gain`
 
 Every command RTK touches is counted on your machine. One command shows what it saved, today and since you installed it.
