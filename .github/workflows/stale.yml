@@ -16,6 +16,8 @@ permissions: {}
 
 jobs:
   stale:
+    # Needs the upstream GitHub App secrets, which forks do not have.
+    if: github.repository == 'rtk-ai/rtk'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0

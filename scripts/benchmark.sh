@@ -220,7 +220,11 @@ count_find_names() {
     /^\[\+[0-9]+ hidden: / { next }   # sqlite recall pointer, same role
     /^\[full output: /   { next }   # sqlite recall pointer for a whole capture
     NF == 0              { next }
-    { n += NF - ($1 ~ /\/$/ ? 1 : 0) }   # grouped lines lead with "dir/"
+    # Grouped lines lead with "dir/". Drop that prefix up to its "/ " so a
+    # directory name with a space (e.g. "Security reports/") is not counted.
+    /\/ / { sub(/^.*\/ /, ""); n += NF; next }
+    /\/$/ { next }
+    { n += NF }
     END { print n + 0 }
   '
 }
@@ -237,7 +241,9 @@ count_find_total() {
     /^\[\+[0-9]+ hidden: / { next }
     /^\[full output: /   { next }
     NF == 0              { next }
-    { shown += NF - ($1 ~ /\/$/ ? 1 : 0) }
+    /\/ / { sub(/^.*\/ /, ""); shown += NF; next }
+    /\/$/ { next }
+    { shown += NF }
     END { print (total ? total : shown + more) + 0 }
   '
 }
