@@ -9,7 +9,9 @@ jobs:
     runs-on: ubuntu-latest
     permissions: {}
     # Skip develop→master PRs (maintainer releases)
+    # Forks skip: needs the upstream GitHub App secrets.
     if: >-
+      github.repository == 'rtk-ai/rtk' &&
       github.event.pull_request.base.ref == 'master' &&
       github.event.pull_request.head.ref != 'develop'
     steps:
