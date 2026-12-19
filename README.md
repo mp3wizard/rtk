@@ -68,6 +68,14 @@ The community built the bash compressor 85k developers starred. Now it is buildi
 
 ## Install & forget
 
+## Security Audit
+| | |
+|-|-|
+| Last audit | 2026-12-19 |
+| Status | ISSUES REMAINING |
+| Summary | 25 advisories found in Cargo.lock / proxy/Cargo.lock; 22 fixed by lockfile bumps, 3 unresolved (chrono ×2 no fix available, libsqlite3-sys needs breaking bump). No HIGH/CRITICAL. 0 live-verified secrets. |
+| Report | [Security reports/security-audit-2026-12-19.md](Security%20reports/security-audit-2026-12-19.md) |
+
 **macOS, and Linux with Homebrew**
 
 ```bash
