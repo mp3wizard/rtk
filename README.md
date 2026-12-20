@@ -67,6 +67,14 @@ The community built the bash compressor 85k developers starred. Now it is buildi
 <br>
 
 ## Install & forget
+## Security Audit
+| | |
+|-|-|
+| Last audit | 2026-12-20 |
+| Status | ISSUES FIXED |
+| Summary | 9 findings: 8 fixed (7 crate advisories + 1 cleared GHSA), 1 unmaintained-crate notice unresolved (chrono, not blocking). Gitleaks hits are test fixtures; no verified secrets. |
+| Report | [Security reports/security-audit-2026-12-20.md](Security%20reports/security-audit-2026-12-20.md) |
+
 
 **macOS, and Linux with Homebrew**
 
