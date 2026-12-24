@@ -22,9 +22,11 @@ jobs:
         with:
           fetch-depth: 50
       - name: Check filter modules have tests
+        env:
+          BASE_REF: ${{ github.base_ref }}
         run: |
-          git fetch origin "${{ github.base_ref }}" --depth=1 || true
-          bash scripts/check-test-presence.sh "origin/${{ github.base_ref }}"
+          git fetch origin "$BASE_REF" --depth=1 || true
+          bash scripts/check-test-presence.sh "origin/$BASE_REF"
 
   fmt:
     name: fmt
@@ -151,6 +153,12 @@ jobs:
         # `--all` is `--workspace`: `rtk` + `engine`. `proxy/` is tested in
         # its own job, since it is not a member.
       - run: cargo test --all
+      # The windows-2025 image no longer gives Git Bash a working python3, so
+      # install.sh's end-to-end zip test was skipped (and failed below).
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: runner.os == 'Windows'
+        with:
+          python-version: '3.x'
       - name: Install unzip when the Windows image has none (install.sh tests)
         if: runner.os == 'Windows'
         shell: bash
