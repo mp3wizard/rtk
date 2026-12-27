@@ -46,7 +46,7 @@ Items 1-4 were re-confirmed by today's scanners; 5-13 are in files this merge do
 CodeQL, mcp-scan (opt-in), mcps-audit, skill-audit and skillspector (no `SKILL.md` changed), runtime review, `cargo test` (no local Rust edits).
 
 ## Raw Scanner Output
-ANSI codes stripped, secret values redacted, local paths shortened, `config-audit` omitted.
+ANSI codes stripped, secret values redacted, commit author and email lines removed, local paths shortened, `config-audit` omitted.
 
 ### gitleaks
 ````
@@ -57,8 +57,6 @@ Entropy:     3.837443
 File:        examples/pipelines/laya-route.toml
 Line:        346
 Commit:      29a90b10b9066924935a69671ed8164372621efb
-Author:      Adrien EPPLING
-Email:       adrieneppling@gmail.com
 Date:        2026-12-02T16:35:48Z
 Fingerprint: 29a90b10b9066924935a69671ed8164372621efb:examples/pipelines/laya-route.toml:generic-api-key:346
 Link:        https://github.com/rtk-ai/rtk/blob/29a90b10b9066924935a69671ed8164372621efb/examples/pipelines/laya-route.toml#L346
@@ -70,8 +68,6 @@ Entropy:     3.651253
 File:        examples/pipelines/laya-route.toml
 Line:        347
 Commit:      29a90b10b9066924935a69671ed8164372621efb
-Author:      Adrien EPPLING
-Email:       adrieneppling@gmail.com
 Date:        2026-12-02T16:35:48Z
 Fingerprint: 29a90b10b9066924935a69671ed8164372621efb:examples/pipelines/laya-route.toml:generic-api-key:347
 Link:        https://github.com/rtk-ai/rtk/blob/29a90b10b9066924935a69671ed8164372621efb/examples/pipelines/laya-route.toml#L347
@@ -83,8 +79,6 @@ Entropy:     4.168296
 File:        proxy/tests/functional.rs
 Line:        1520
 Commit:      29cf99c569cd9052b5211660af19064135c5d4b3
-Author:      Adrien EPPLING
-Email:       43991222+aeppling@users.noreply.github.com
 Date:        2026-11-29T16:56:21Z
 Fingerprint: 29cf99c569cd9052b5211660af19064135c5d4b3:proxy/tests/functional.rs:generic-api-key:1520
 Link:        https://github.com/rtk-ai/rtk/blob/29cf99c569cd9052b5211660af19064135c5d4b3/proxy/tests/functional.rs#L1520
@@ -96,8 +90,6 @@ Entropy:     4.168296
 File:        proxy/tests/functional.rs
 Line:        1333
 Commit:      a2bcee7a4bb7022e09d967aff0d6af60a7073988
-Author:      Adrien EPPLING
-Email:       adrieneppling@gmail.com
 Date:        2026-10-23T11:07:31Z
 Fingerprint: a2bcee7a4bb7022e09d967aff0d6af60a7073988:proxy/tests/functional.rs:generic-api-key:1333
 Link:        https://github.com/rtk-ai/rtk/blob/a2bcee7a4bb7022e09d967aff0d6af60a7073988/proxy/tests/functional.rs#L1333
@@ -109,8 +101,6 @@ Entropy:     4.368523
 File:        tests/guard_integration_test.rs
 Line:        166
 Commit:      0baf07e2ae3b6937afdb48420ea98b10119fef8c
-Author:      kingpy-bot
-Email:       298750572+kingpy-bot@users.noreply.github.com
 Date:        2026-07-11T14:35:01Z
 Fingerprint: 0baf07e2ae3b6937afdb48420ea98b10119fef8c:tests/guard_integration_test.rs:stripe-access-token:166
 Link:        https://github.com/rtk-ai/rtk/blob/0baf07e2ae3b6937afdb48420ea98b10119fef8c/tests/guard_integration_test.rs#L166
@@ -122,8 +112,6 @@ Entropy:     4.368523
 File:        tests/guard_integration_test.rs
 Line:        184
 Commit:      0baf07e2ae3b6937afdb48420ea98b10119fef8c
-Author:      kingpy-bot
-Email:       298750572+kingpy-bot@users.noreply.github.com
 Date:        2026-07-11T14:35:01Z
 Fingerprint: 0baf07e2ae3b6937afdb48420ea98b10119fef8c:tests/guard_integration_test.rs:stripe-access-token:184
 Link:        https://github.com/rtk-ai/rtk/blob/0baf07e2ae3b6937afdb48420ea98b10119fef8c/tests/guard_integration_test.rs#L184
@@ -135,8 +123,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-07-07.md
 Line:        20
 Commit:      9329f3dd1712b076d1ec5e06b13ae3f12027c254
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-07-08T02:13:14Z
 Fingerprint: 9329f3dd1712b076d1ec5e06b13ae3f12027c254:Security reports/security-audit-2026-07-07.md:stripe-access-token:20
 Link:        https://github.com/rtk-ai/rtk/blob/9329f3dd1712b076d1ec5e06b13ae3f12027c254/Security%20reports/security-audit-2026-07-07.md?plain=1#L20
@@ -148,8 +134,6 @@ Entropy:     4.247928
 File:        Security reports/security-audit-2026-07-01.md
 Line:        31
 Commit:      be0c645072ab76eac31fb3ac0663810de64efb02
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-07-01T03:45:44Z
 Fingerprint: be0c645072ab76eac31fb3ac0663810de64efb02:Security reports/security-audit-2026-07-01.md:generic-api-key:31
 Link:        https://github.com/rtk-ai/rtk/blob/be0c645072ab76eac31fb3ac0663810de64efb02/Security%20reports/security-audit-2026-07-01.md?plain=1#L31
@@ -161,8 +145,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-07-01.md
 Line:        32
 Commit:      be0c645072ab76eac31fb3ac0663810de64efb02
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-07-01T03:45:44Z
 Fingerprint: be0c645072ab76eac31fb3ac0663810de64efb02:Security reports/security-audit-2026-07-01.md:stripe-access-token:32
 Link:        https://github.com/rtk-ai/rtk/blob/be0c645072ab76eac31fb3ac0663810de64efb02/Security%20reports/security-audit-2026-07-01.md?plain=1#L32
@@ -174,8 +156,6 @@ Entropy:     4.247928
 File:        Security reports/security-audit-2026-06-29.md
 Line:        43
 Commit:      a2d57e9af91dfe07c78792a4be360fecc07d043a
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-30T12:02:06Z
 Fingerprint: a2d57e9af91dfe07c78792a4be360fecc07d043a:Security reports/security-audit-2026-06-29.md:generic-api-key:43
 Link:        https://github.com/rtk-ai/rtk/blob/a2d57e9af91dfe07c78792a4be360fecc07d043a/Security%20reports/security-audit-2026-06-29.md?plain=1#L43
@@ -187,8 +167,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-06-22.md
 Line:        40
 Commit:      5aef44dff3fc1a3dc46ab41514e98579c3807c0b
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-26T01:58:25Z
 Fingerprint: 5aef44dff3fc1a3dc46ab41514e98579c3807c0b:Security reports/security-audit-2026-06-22.md:stripe-access-token:40
 Link:        https://github.com/rtk-ai/rtk/blob/5aef44dff3fc1a3dc46ab41514e98579c3807c0b/Security%20reports/security-audit-2026-06-22.md?plain=1#L40
@@ -200,8 +178,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-06-19.md
 Line:        53
 Commit:      5d334bf4b6e5b8416363767deb95c4e4298884f4
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-19T02:30:02Z
 Fingerprint: 5d334bf4b6e5b8416363767deb95c4e4298884f4:Security reports/security-audit-2026-06-19.md:stripe-access-token:53
 Link:        https://github.com/rtk-ai/rtk/blob/5d334bf4b6e5b8416363767deb95c4e4298884f4/Security%20reports/security-audit-2026-06-19.md?plain=1#L53
@@ -213,8 +189,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-06-09.md
 Line:        48
 Commit:      c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-17T02:27:35Z
 Fingerprint: c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e:Security reports/security-audit-2026-06-09.md:stripe-access-token:48
 Link:        https://github.com/rtk-ai/rtk/blob/c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e/Security%20reports/security-audit-2026-06-09.md?plain=1#L48
@@ -226,8 +200,6 @@ Entropy:     3.846439
 File:        Security reports/security-audit-2026-06-08.md
 Line:        18
 Commit:      c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-17T02:27:35Z
 Fingerprint: c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e:Security reports/security-audit-2026-06-08.md:generic-api-key:18
 Link:        https://github.com/rtk-ai/rtk/blob/c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e/Security%20reports/security-audit-2026-06-08.md?plain=1#L18
@@ -239,8 +211,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-06-08.md
 Line:        20
 Commit:      c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-17T02:27:35Z
 Fingerprint: c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e:Security reports/security-audit-2026-06-08.md:stripe-access-token:20
 Link:        https://github.com/rtk-ai/rtk/blob/c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e/Security%20reports/security-audit-2026-06-08.md?plain=1#L20
@@ -252,8 +222,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-06-17.md
 Line:        21
 Commit:      c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-17T02:27:35Z
 Fingerprint: c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e:Security reports/security-audit-2026-06-17.md:stripe-access-token:21
 Link:        https://github.com/rtk-ai/rtk/blob/c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e/Security%20reports/security-audit-2026-06-17.md?plain=1#L21
@@ -265,8 +233,6 @@ Entropy:     3.846439
 File:        Security reports/security-audit-2026-06-10.md
 Line:        59
 Commit:      c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-17T02:27:35Z
 Fingerprint: c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e:Security reports/security-audit-2026-06-10.md:generic-api-key:59
 Link:        https://github.com/rtk-ai/rtk/blob/c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e/Security%20reports/security-audit-2026-06-10.md?plain=1#L59
@@ -278,8 +244,6 @@ Entropy:     4.247928
 File:        Security reports/security-audit-2026-06-15.md
 Line:        83
 Commit:      c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-17T02:27:35Z
 Fingerprint: c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e:Security reports/security-audit-2026-06-15.md:generic-api-key:83
 Link:        https://github.com/rtk-ai/rtk/blob/c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e/Security%20reports/security-audit-2026-06-15.md?plain=1#L83
@@ -291,8 +255,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-06-15.md
 Line:        86
 Commit:      c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-17T02:27:35Z
 Fingerprint: c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e:Security reports/security-audit-2026-06-15.md:stripe-access-token:86
 Link:        https://github.com/rtk-ai/rtk/blob/c90e2a4ec04bf07dcbda46f59f43b905e1d15b5e/Security%20reports/security-audit-2026-06-15.md?plain=1#L86
@@ -304,8 +266,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-06-06.md
 Line:        22
 Commit:      5bf77c4d15f9e20e98d10f096cfa150c3dc395d7
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-06T04:38:40Z
 Fingerprint: 5bf77c4d15f9e20e98d10f096cfa150c3dc395d7:Security reports/security-audit-2026-06-06.md:stripe-access-token:22
 Link:        https://github.com/rtk-ai/rtk/blob/5bf77c4d15f9e20e98d10f096cfa150c3dc395d7/Security%20reports/security-audit-2026-06-06.md?plain=1#L22
@@ -317,8 +277,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-06-04.md
 Line:        21
 Commit:      5bf77c4d15f9e20e98d10f096cfa150c3dc395d7
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-06-06T04:38:40Z
 Fingerprint: 5bf77c4d15f9e20e98d10f096cfa150c3dc395d7:Security reports/security-audit-2026-06-04.md:stripe-access-token:21
 Link:        https://github.com/rtk-ai/rtk/blob/5bf77c4d15f9e20e98d10f096cfa150c3dc395d7/Security%20reports/security-audit-2026-06-04.md?plain=1#L21
@@ -330,8 +288,6 @@ Entropy:     4.247928
 File:        Security reports/security-audit-2026-05-29.md
 Line:        50
 Commit:      4080adc80dff5bd68895cdca7acdd9f9280e4873
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-05-31T15:45:48Z
 Fingerprint: 4080adc80dff5bd68895cdca7acdd9f9280e4873:Security reports/security-audit-2026-05-29.md:generic-api-key:50
 Link:        https://github.com/rtk-ai/rtk/blob/4080adc80dff5bd68895cdca7acdd9f9280e4873/Security%20reports/security-audit-2026-05-29.md?plain=1#L50
@@ -343,8 +299,6 @@ Entropy:     3.846439
 File:        Security reports/security-audit-2026-05-29.md
 Line:        52
 Commit:      4080adc80dff5bd68895cdca7acdd9f9280e4873
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-05-31T15:45:48Z
 Fingerprint: 4080adc80dff5bd68895cdca7acdd9f9280e4873:Security reports/security-audit-2026-05-29.md:generic-api-key:52
 Link:        https://github.com/rtk-ai/rtk/blob/4080adc80dff5bd68895cdca7acdd9f9280e4873/Security%20reports/security-audit-2026-05-29.md?plain=1#L52
@@ -356,8 +310,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-05-29.md
 Line:        49
 Commit:      4080adc80dff5bd68895cdca7acdd9f9280e4873
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-05-31T15:45:48Z
 Fingerprint: 4080adc80dff5bd68895cdca7acdd9f9280e4873:Security reports/security-audit-2026-05-29.md:stripe-access-token:49
 Link:        https://github.com/rtk-ai/rtk/blob/4080adc80dff5bd68895cdca7acdd9f9280e4873/Security%20reports/security-audit-2026-05-29.md?plain=1#L49
@@ -369,8 +321,6 @@ Entropy:     4.321928
 File:        Security reports/security-audit-2026-05-31.md
 Line:        44
 Commit:      4080adc80dff5bd68895cdca7acdd9f9280e4873
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-05-31T15:45:48Z
 Fingerprint: 4080adc80dff5bd68895cdca7acdd9f9280e4873:Security reports/security-audit-2026-05-31.md:generic-api-key:44
 Link:        https://github.com/rtk-ai/rtk/blob/4080adc80dff5bd68895cdca7acdd9f9280e4873/Security%20reports/security-audit-2026-05-31.md?plain=1#L44
@@ -382,8 +332,6 @@ Entropy:     4.247928
 File:        Security reports/security-audit-2026-05-24.md
 Line:        51
 Commit:      be9edfe85958808b5c78d9dd55c60bbd222c4484
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-05-27T04:39:03Z
 Fingerprint: be9edfe85958808b5c78d9dd55c60bbd222c4484:Security reports/security-audit-2026-05-24.md:generic-api-key:51
 Link:        https://github.com/rtk-ai/rtk/blob/be9edfe85958808b5c78d9dd55c60bbd222c4484/Security%20reports/security-audit-2026-05-24.md?plain=1#L51
@@ -395,8 +343,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-05-24.md
 Line:        53
 Commit:      be9edfe85958808b5c78d9dd55c60bbd222c4484
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-05-27T04:39:03Z
 Fingerprint: be9edfe85958808b5c78d9dd55c60bbd222c4484:Security reports/security-audit-2026-05-24.md:stripe-access-token:53
 Link:        https://github.com/rtk-ai/rtk/blob/be9edfe85958808b5c78d9dd55c60bbd222c4484/Security%20reports/security-audit-2026-05-24.md?plain=1#L53
@@ -408,8 +354,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-05-27.md
 Line:        47
 Commit:      be9edfe85958808b5c78d9dd55c60bbd222c4484
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-05-27T04:39:03Z
 Fingerprint: be9edfe85958808b5c78d9dd55c60bbd222c4484:Security reports/security-audit-2026-05-27.md:stripe-access-token:47
 Link:        https://github.com/rtk-ai/rtk/blob/be9edfe85958808b5c78d9dd55c60bbd222c4484/Security%20reports/security-audit-2026-05-27.md?plain=1#L47
@@ -421,8 +365,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-05-27.md
 Line:        49
 Commit:      be9edfe85958808b5c78d9dd55c60bbd222c4484
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-05-27T04:39:03Z
 Fingerprint: be9edfe85958808b5c78d9dd55c60bbd222c4484:Security reports/security-audit-2026-05-27.md:stripe-access-token:49
 Link:        https://github.com/rtk-ai/rtk/blob/be9edfe85958808b5c78d9dd55c60bbd222c4484/Security%20reports/security-audit-2026-05-27.md?plain=1#L49
@@ -434,8 +376,6 @@ Entropy:     4.247928
 File:        Security reports/security-audit-2026-05-22.md
 Line:        36
 Commit:      060a63ec760593abf650ccca92de8162c2167070
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-05-22T02:12:48Z
 Fingerprint: 060a63ec760593abf650ccca92de8162c2167070:Security reports/security-audit-2026-05-22.md:generic-api-key:36
 Link:        https://github.com/rtk-ai/rtk/blob/060a63ec760593abf650ccca92de8162c2167070/Security%20reports/security-audit-2026-05-22.md?plain=1#L36
@@ -447,8 +387,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-04-19.md
 Line:        17
 Commit:      bebc9d61097af6365ec767af42fbc5f2346f906d
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-04-19T02:51:05Z
 Fingerprint: bebc9d61097af6365ec767af42fbc5f2346f906d:Security reports/security-audit-2026-04-19.md:stripe-access-token:17
 Link:        https://github.com/rtk-ai/rtk/blob/bebc9d61097af6365ec767af42fbc5f2346f906d/Security%20reports/security-audit-2026-04-19.md?plain=1#L17
@@ -460,8 +398,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-04-18.md
 Line:        36
 Commit:      434f367e7903710d2ed6f666caca207f19b0bf23
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-04-18T04:31:36Z
 Fingerprint: 434f367e7903710d2ed6f666caca207f19b0bf23:Security reports/security-audit-2026-04-18.md:stripe-access-token:36
 Link:        https://github.com/rtk-ai/rtk/blob/434f367e7903710d2ed6f666caca207f19b0bf23/Security%20reports/security-audit-2026-04-18.md?plain=1#L36
@@ -473,8 +409,6 @@ Entropy:     4.418296
 File:        Security reports/security-audit-2026-04-18.md
 Line:        39
 Commit:      434f367e7903710d2ed6f666caca207f19b0bf23
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-04-18T04:31:36Z
 Fingerprint: 434f367e7903710d2ed6f666caca207f19b0bf23:Security reports/security-audit-2026-04-18.md:stripe-access-token:39
 Link:        https://github.com/rtk-ai/rtk/blob/434f367e7903710d2ed6f666caca207f19b0bf23/Security%20reports/security-audit-2026-04-18.md?plain=1#L39
@@ -486,8 +420,6 @@ Entropy:     4.418296
 File:        Security reports/2026-04-16-security-report.md
 Line:        64
 Commit:      20dca8a4d5230762634aef56239d37f88d614b52
-Author:      mp3wizard
-Email:       mp3wizard@gmail.com
 Date:        2026-04-16T06:30:15Z
 Fingerprint: 20dca8a4d5230762634aef56239d37f88d614b52:Security reports/2026-04-16-security-report.md:stripe-access-token:64
 Link:        https://github.com/rtk-ai/rtk/blob/20dca8a4d5230762634aef56239d37f88d614b52/Security%20reports/2026-04-16-security-report.md?plain=1#L64
@@ -499,8 +431,6 @@ Entropy:     4.247928
 File:        scripts/benchmark/cloud-init.yaml
 Line:        613
 Commit:      cc15ea7a8cf2158ed3295c8f1b9e8b122571e250
-Author:      Patrick szymkowiak
-Email:       patrick.szymkowiak@innovtech.eu
 Date:        2026-04-16T09:27:07Z
 Fingerprint: cc15ea7a8cf2158ed3295c8f1b9e8b122571e250:scripts/benchmark/cloud-init.yaml:generic-api-key:613
 Link:        https://github.com/rtk-ai/rtk/blob/cc15ea7a8cf2158ed3295c8f1b9e8b122571e250/scripts/benchmark/cloud-init.yaml#L613
@@ -512,8 +442,6 @@ Entropy:     4.247928
 File:        scripts/benchmark/cloud-init.yaml
 Line:        282
 Commit:      d22759b8c5254ad9c4a455f10cb7de75e92df581
-Author:      Patrick szymkowiak
-Email:       patrick.szymkowiak@innovtech.eu
 Date:        2026-03-25T19:47:13Z
 Fingerprint: d22759b8c5254ad9c4a455f10cb7de75e92df581:scripts/benchmark/cloud-init.yaml:generic-api-key:282
 Link:        https://github.com/rtk-ai/rtk/blob/d22759b8c5254ad9c4a455f10cb7de75e92df581/scripts/benchmark/cloud-init.yaml#L282
@@ -525,8 +453,6 @@ Entropy:     4.065260
 File:        src/cmds/cloud/aws_cmd.rs
 Line:        1878
 Commit:      d1b37ced0154ad2d78409191bf5be3215a93a18a
-Author:      Jb
-Email:       jb@Jbs-MacBook-Pro.localdomain
 Date:        2026-03-30T17:08:08Z
 Fingerprint: d1b37ced0154ad2d78409191bf5be3215a93a18a:src/cmds/cloud/aws_cmd.rs:generic-api-key:1878
 Link:        https://github.com/rtk-ai/rtk/blob/d1b37ced0154ad2d78409191bf5be3215a93a18a/src/cmds/cloud/aws_cmd.rs#L1878
@@ -538,8 +464,6 @@ Entropy:     4.065260
 File:        src/cmds/cloud/aws_cmd.rs
 Line:        1879
 Commit:      d1b37ced0154ad2d78409191bf5be3215a93a18a
-Author:      Jb
-Email:       jb@Jbs-MacBook-Pro.localdomain
 Date:        2026-03-30T17:08:08Z
 Fingerprint: d1b37ced0154ad2d78409191bf5be3215a93a18a:src/cmds/cloud/aws_cmd.rs:generic-api-key:1879
 Link:        https://github.com/rtk-ai/rtk/blob/d1b37ced0154ad2d78409191bf5be3215a93a18a/src/cmds/cloud/aws_cmd.rs#L1879
@@ -551,8 +475,6 @@ Entropy:     4.057390
 File:        src/cmds/cloud/aws_cmd.rs
 Line:        1923
 Commit:      d1b37ced0154ad2d78409191bf5be3215a93a18a
-Author:      Jb
-Email:       jb@Jbs-MacBook-Pro.localdomain
 Date:        2026-03-30T17:08:08Z
 Fingerprint: d1b37ced0154ad2d78409191bf5be3215a93a18a:src/cmds/cloud/aws_cmd.rs:generic-api-key:1923
 Link:        https://github.com/rtk-ai/rtk/blob/d1b37ced0154ad2d78409191bf5be3215a93a18a/src/cmds/cloud/aws_cmd.rs#L1923
@@ -564,8 +486,6 @@ Entropy:     4.057390
 File:        src/cmds/cloud/aws_cmd.rs
 Line:        1923
 Commit:      d1b37ced0154ad2d78409191bf5be3215a93a18a
-Author:      Jb
-Email:       jb@Jbs-MacBook-Pro.localdomain
 Date:        2026-03-30T17:08:08Z
 Fingerprint: d1b37ced0154ad2d78409191bf5be3215a93a18a:src/cmds/cloud/aws_cmd.rs:generic-api-key:1923
 Link:        https://github.com/rtk-ai/rtk/blob/d1b37ced0154ad2d78409191bf5be3215a93a18a/src/cmds/cloud/aws_cmd.rs#L1923
@@ -577,8 +497,6 @@ Entropy:     3.846439
 File:        src/cmds/cloud/aws_cmd.rs
 Line:        2035
 Commit:      d1b37ced0154ad2d78409191bf5be3215a93a18a
-Author:      Jb
-Email:       jb@Jbs-MacBook-Pro.localdomain
 Date:        2026-03-30T17:08:08Z
 Fingerprint: d1b37ced0154ad2d78409191bf5be3215a93a18a:src/cmds/cloud/aws_cmd.rs:generic-api-key:2035
 Link:        https://github.com/rtk-ai/rtk/blob/d1b37ced0154ad2d78409191bf5be3215a93a18a/src/cmds/cloud/aws_cmd.rs#L2035
@@ -590,8 +508,6 @@ Entropy:     4.418296
 File:        SECURITY.md
 Line:        151
 Commit:      66101ebb65076359a1530d8f19e11a17c268bce2
-Author:      Florian BRUNIAUX
-Email:       florian@bruniaux.com
 Date:        2026-02-02T12:57:51Z
 Fingerprint: 66101ebb65076359a1530d8f19e11a17c268bce2:SECURITY.md:stripe-access-token:151
 Link:        https://github.com/rtk-ai/rtk/blob/66101ebb65076359a1530d8f19e11a17c268bce2/SECURITY.md?plain=1#L151
@@ -688,7 +604,6 @@ Detector Type: JDBC
 Decoder Type: PLAIN
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 9
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -700,7 +615,6 @@ Detector Type: JDBC
 Decoder Type: HTML
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 9
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -712,7 +626,6 @@ Detector Type: JDBC
 Decoder Type: HTML
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 9
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -724,7 +637,6 @@ Detector Type: JDBC
 Decoder Type: HTML
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 79
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -736,7 +648,6 @@ Detector Type: JDBC
 Decoder Type: HTML
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 79
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -748,7 +659,6 @@ Detector Type: JDBC
 Decoder Type: HTML
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 104
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -760,7 +670,6 @@ Detector Type: JDBC
 Decoder Type: HTML
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 128
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -772,7 +681,6 @@ Detector Type: JDBC
 Decoder Type: HTML
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 141
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -784,7 +692,6 @@ Detector Type: JDBC
 Decoder Type: HTML
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 92
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -796,7 +703,6 @@ Detector Type: JDBC
 Decoder Type: HTML
 Raw result: [REDACTED]
 Commit: 06f95bb65b56b83ba5658f772c2bd06a884f2cb4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-12-19.md
 Line: 104
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -809,7 +715,6 @@ Detector Type: JDBC
 Decoder Type: PLAIN
 Raw result: [REDACTED]
 Commit: a21df4cff711104cacfe9769c9010eb22f8893e4
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-11-06.md
 Line: 36
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -823,7 +728,6 @@ Detector Type: JDBC
 Decoder Type: PLAIN
 Raw result: [REDACTED]
 Commit: d22fb59cbc5dd121ce8d1218104507c66ad67656
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-11-05.md
 Line: 270
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -836,7 +740,6 @@ Detector Type: JDBC
 Decoder Type: PLAIN
 Raw result: [REDACTED]
 Commit: d22fb59cbc5dd121ce8d1218104507c66ad67656
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-11-05.md
 Line: 284
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -849,7 +752,6 @@ Detector Type: JDBC
 Decoder Type: PLAIN
 Raw result: [REDACTED]
 Commit: d22fb59cbc5dd121ce8d1218104507c66ad67656
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-11-05.md
 Line: 270
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -862,7 +764,6 @@ Detector Type: JDBC
 Decoder Type: PLAIN
 Raw result: [REDACTED]
 Commit: d22fb59cbc5dd121ce8d1218104507c66ad67656
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-11-05.md
 Line: 284
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -875,7 +776,6 @@ Detector Type: JDBC
 Decoder Type: PLAIN
 Raw result: [REDACTED]
 Commit: fc9ce3dcde5a7dbb52759a9953d4fb3bec553eac
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-10-31.md
 Line: 26
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
@@ -889,7 +789,6 @@ Detector Type: JDBC
 Decoder Type: PLAIN
 Raw result: [REDACTED]
 Commit: 9053d33f874d3d92493948ee52d22f9aa0eb0503
-Email: mp3wizard <mp3wizard@gmail.com>
 File: Security reports/security-audit-2026-10-11.md
 Line: 26
 Repository: file://~/Public/Claude%20Proxy/rtk/.claude/worktrees/laughing-faraday-f61169
