@@ -104,10 +104,10 @@ Restart your agent. That's it: when it runs `git status`, RTK runs `rtk git stat
 ## Security Audit
 | | |
 |-|-|
-| Last audit | 2026-12-26 |
+| Last audit | 2026-12-27 |
 | Status | ISSUES REMAINING |
-| Summary | No new advisories or credentials; open (13, no HIGH/CRITICAL): telemetry prompt defaults to Yes (Medium), project init/uninstall follows symlinks out of the project (Medium), libsqlite3-sys (Medium, proxy pin), chrono unmaintained, unpinned GitHub Actions tags, two minor share-card scoping leaks |
-| Report | [Security reports/security-audit-2026-12-26.md](Security%20reports/security-audit-2026-12-26.md) |
+| Summary | 13 carried low/medium items, 0 new; none HIGH/CRITICAL; 0 verified secrets |
+| Report | [Security reports/security-audit-2026-12-27.md](Security%20reports/security-audit-2026-12-27.md) |
 
 ## Measure it: `rtk gain`
 
