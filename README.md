@@ -106,10 +106,10 @@ Restart your agent. That's it: when it runs `git status`, RTK runs `rtk git stat
 ## Security Audit
 | | |
 |-|-|
-| Last audit | 2026-12-31 |
+| Last audit | 2027-01-02 |
 | Status | ISSUES REMAINING |
-| Summary | 14 low/medium items (13 carried, 1 new); none HIGH/CRITICAL; 0 verified secrets |
-| Report | [Security reports/security-audit-2026-12-31.md](Security%20reports/security-audit-2026-12-31.md) |
+| Summary | 15 low/medium items (14 carried, 1 new); none HIGH/CRITICAL; 0 verified secrets |
+| Report | [Security reports/security-audit-2027-01-02.md](Security%20reports/security-audit-2027-01-02.md) |
 
 ## Measure it: `rtk gain`
 
